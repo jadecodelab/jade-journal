@@ -4,6 +4,28 @@ A privacy-focused personal journal with AI reflection, deployable to the cloud o
 
 **Live app:** [https://jade-journal.onrender.com](https://jade-journal.onrender.com)
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/mobile-01-home.png" width="220" alt="Home dashboard with streak, On This Day, and recent entries"><br><sub>Home</sub></td>
+    <td align="center"><img src="screenshots/mobile-06-write.png" width="220" alt="Journal editor with mood, confidence, and tags"><br><sub>Write</sub></td>
+    <td align="center"><img src="screenshots/mobile-02-entry.png" width="220" alt="Entry view with AI Assistant actions"><br><sub>Entry + AI Assistant</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/mobile-04-timeline.png" width="220" alt="Timeline calendar view"><br><sub>Timeline</sub></td>
+    <td align="center"><img src="screenshots/mobile-03-search.png" width="220" alt="Search with mood, confidence, date, and tag filters"><br><sub>Search</sub></td>
+    <td align="center"><img src="screenshots/mobile-05-reflect.png" width="220" alt="Monthly and yearly AI reflections"><br><sub>Reflect</sub></td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="screenshots/desktop-01-home.png" width="720" alt="Desktop home view"><br>
+  <sub>Desktop</sub>
+</p>
+
+<sub>Screenshots use sample data.</sub>
+
 ## Features
 
 - **Journal Editor** — distraction-free writing with autosave, word count, mood picker, and confidence level
